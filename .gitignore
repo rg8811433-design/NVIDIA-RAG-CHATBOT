@@ -1,0 +1,26 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Qdrant database
+qdrant_db/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# PDF documents (keep large/copyrighted documents out of GitHub)
+data/documents/*.pdf
